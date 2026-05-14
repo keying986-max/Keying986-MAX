@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Keying 👋
 
-<!--
-**keying986-max/Keying986-MAX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am interested in carbon sequestration, remote sensing, and Google Earth Engine.
 
-Here are some ideas to get you started:
+## Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Carbon sequestration
+- Remote sensing
+- Land use / land cover change
+- Google Earth Engine
+- Environmental data analysis
+
+## Skills
+
+- Google Earth Engine
+- JavaScript
+- Python
+- GIS
+- Remote sensing
+
+## Projects
+
+### Google Earth Engine Scripts
+I am building a collection of GEE scripts for remote sensing and carbon-related analysis.
+
+## Contact
+
+Email: keying986@gmail.com
